@@ -1,0 +1,24 @@
+# ============================================
+# DEPENDENCIAS DEL PROYECTO
+# backend/requirements.txt
+# ============================================
+
+# Framework web
+fastapi==0.109.1
+uvicorn[standard]==0.24.0.post1
+
+# Manejo de grafos y mapas
+osmnx==1.9.1
+networkx==3.2.1
+
+# Procesamiento de datos
+pandas==2.1.4
+numpy==1.26.2
+scikit-learn==1.4.0
+textblob==0.17.1
+
+# Servidor web
+Werkzeug==3.0.1  # heredado; puedes removerlo si no usas Flask
+
+# Utilidades
+python-dotenv==1.0.0

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rutas Tarija</title>
+    <link rel="stylesheet" href="vendor/leaflet/leaflet.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <section class="controls">
+        <h1>Rutas Tarija</h1>
+        <div class="input-group">
+          <label>Modo</label>
+          <select id="mode">
+            <option value="dijkstra">Dijkstra</option>
+            <option value="astar">A*</option>
+            <option value="ambos">Ambos</option>
+          </select>
+        </div>
+        <p class="hint">Haz clic en el mapa: primero fija origen, luego destino. El rectángulo amarillo marca el área soportada.</p>
+        <button id="btn-reset">Limpiar selección</button>
+        <button id="btn-route">Calcular ruta</button>
+        <button id="btn-traffic" class="secondary">Ver congestión</button>
+        <div id="route-info"></div>
+        <hr />
+        <button id="btn-comments">Comentarios</button>
+        <div id="comments-box"></div>
+      </section>
+      <section class="map-container">
+        <div id="map"></div>
+      </section>
+    </main>
+
+    <script src="vendor/leaflet/leaflet.js"></script>
+    <script type="module" src="js/ui.js"></script>
+  </body>
+</html>

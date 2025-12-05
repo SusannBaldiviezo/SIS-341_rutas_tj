@@ -1,0 +1,32 @@
+[
+  {
+    "nombre": "Plaza Luis de Fuentes",
+    "lat": -21.53513,
+    "lon": -64.72957
+  },
+  {
+    "nombre": "Mercado Central",
+    "lat": -21.53434,
+    "lon": -64.73095
+  },
+  {
+    "nombre": "Parque Bolívar",
+    "lat": -21.52983,
+    "lon": -64.72375
+  },
+  {
+    "nombre": "Plaza Sucre",
+    "lat": -21.5291,
+    "lon": -64.7311
+  },
+  {
+    "nombre": "Hospital San Juan de Dios",
+    "lat": -21.5284,
+    "lon": -64.7325
+  },
+  {
+    "nombre": "Terminal de Buses",
+    "lat": -21.5412,
+    "lon": -64.7319
+  }
+]
